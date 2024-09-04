@@ -6,7 +6,7 @@ If you enjoy foraging or love experimenting with unique and flavorful ingredient
 Before we get into the recipe, let's take a moment to understand what Chicken of the Woods mushrooms are. These mushrooms are often found growing on tree trunks and have a bright orange or yellow color, making them easy to spot in the wild. Their name comes from their texture and taste, which many people compare to Chicken. Because of this, Chicken of the Woods mushrooms are often used as a vegetarian substitute for Chicken in various dishes.
 
 ## Ingredients for Chicken of the Woods Recipe
-The first step in any [Recipe](https://eatengood.com/ranna_recipe_category/recipe/)is gathering your ingredients. Here's what you'll need to make a basic Chicken of the Woods dish:
+The first step in any Recipe is gathering your ingredients. Here's what you'll need to make a basic Chicken of the Woods dish:
 Chicken of the Woods mushrooms (about 500 grams)
 Olive oil (2 tablespoons)
 Garlic (3 cloves, minced)
@@ -67,7 +67,7 @@ Incorporate global flavors: Chicken of the Woods mushrooms are like a blank canv
 Whether you're cooking for a weeknight dinner or a special occasion, there's a Chicken of the Woods recipe for every situation. Here are a few ideas to inspire your next meal:
 
 ### Weeknight Dinner
-The sautéed Chicken of the Woods recipe is perfect for a quick and easy dinner. It's simple, flavorful, and pairs well with just about anything. For a balanced meal, serve it with roasted potatoes or a crisp green salad.
+The sautéed Chicken of the Woods [Recipe](https://eatengood.com/ranna_recipe_category/recipe/)is perfect for a quick and easy dinner. It's simple, flavorful, and pairs well with just about anything. For a balanced meal, serve it with roasted potatoes or a crisp green salad.
 
 ### Weekend Brunch
 Elevate your brunch game with a Chicken of the Woods frittata. Sauté the mushrooms with onions and garlic, then mix them into a beaten egg. Pour everything into a skillet and cook until the eggs are set. Top with fresh herbs and serve with toast.
