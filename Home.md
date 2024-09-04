@@ -67,7 +67,7 @@ Incorporate global flavors: Chicken of the Woods mushrooms are like a blank canv
 Whether you're cooking for a weeknight dinner or a special occasion, there's a Chicken of the Woods recipe for every situation. Here are a few ideas to inspire your next meal:
 
 ### Weeknight Dinner
-The sautéed Chicken of the Woods [Recipe](https://eatengood.com/ranna_recipe_category/recipe/)is perfect for a quick and easy dinner. It's simple, flavorful, and pairs well with just about anything. For a balanced meal, serve it with roasted potatoes or a crisp green salad.
+The sautéed Chicken of the Woods Recipe is perfect for a quick and easy dinner. It's simple, flavorful, and pairs well with just about anything. For a balanced meal, serve it with roasted potatoes or a crisp green salad.
 
 ### Weekend Brunch
 Elevate your brunch game with a Chicken of the Woods frittata. Sauté the mushrooms with onions and garlic, then mix them into a beaten egg. Pour everything into a skillet and cook until the eggs are set. Top with fresh herbs and serve with toast.
@@ -81,4 +81,4 @@ Grilled Chicken of the Woods mushrooms make an excellent addition to any BBQ spr
 ## Conclusion: 
 ## Why Chicken of the Woods Recipes Are Worth Trying
 
-Chicken of the Woods mushrooms offer a unique and delicious way to enjoy the flavors and textures of Chicken without actually using meat. Whether you're a seasoned forager or new to cooking with wild mushrooms, these recipes will become a favorite in your kitchen. With their versatility and the ability to absorb various flavors, Chicken of the Woods mushrooms are a true culinary gem. So, next time you come across these vibrant mushrooms, don't hesitate to bring them into your kitchen and explore the many delicious possibilities.
+Chicken of the Woods mushrooms offer a unique and delicious way to enjoy the flavors and textures of Chicken without actually using meat. Whether you're a seasoned forager or new to cooking with wild mushrooms, these [Recipe](https://eatengood.com/ranna_recipe_category/recipe/) will become a favorite in your kitchen. With their versatility and the ability to absorb various flavors, Chicken of the Woods mushrooms are a true culinary gem. So, next time you come across these vibrant mushrooms, don't hesitate to bring them into your kitchen and explore the many delicious possibilities.
